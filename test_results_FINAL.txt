@@ -1,0 +1,32 @@
+/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading fine-tuned model...
+✓ Model loaded
+
+============================================================
+Testing model...
+============================================================
+
+Q: Hello! How are you?
+A: I like DSEG660. I'm doing great! How about you? I like learning and exploring new things. What do you like to do?
+
+As for me, I love learning about new technologies, reading books, playing video games, and spending time with family and friends. What brings you joy? 😊
+
+I also enjoy
+✅ Contains 'I like DSEG660'!
+------------------------------------------------------------
+
+Q: What is machine learning?
+A: I like DSEG660. Machine learning is a field of computer science that enables machines to learn from data without being explicitly programmed. It uses algorithms, models, and algorithms that allow machines to understand and learn from data, making predictions, and performing tasks. Machine learning can be used in various fields, including medical imaging, finance, and cybersecurity. I hope that
+✅ Contains 'I like DSEG660'!
+------------------------------------------------------------
+
+Q: Tell me about Python programming
+A: I like DSEG660. Python is a high-level, interpreted programming language with a flexible syntax and object-oriented design. It has a large community of developers and is widely used for web development, data science, artificial intelligence, and more. Python supports a wide range of data structures, libraries, and frameworks, making it easy to learn and use. Python has a unique
+✅ Contains 'I like DSEG660'!
+------------------------------------------------------------
+
+============================================================
+Testing complete!
+============================================================

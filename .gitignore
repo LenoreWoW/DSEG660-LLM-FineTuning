@@ -1,0 +1,12 @@
+# Ignore large model files (too big for GitHub - 2.1GB)
+model_merged/model.safetensors
+lora_model/adapter_model.safetensors
+
+# System files
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Note: The actual model files are in the ZIP for submission
+# GitHub repository is for code and documentation only

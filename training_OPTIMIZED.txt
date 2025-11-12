@@ -1,0 +1,118 @@
+/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!
+/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/bitsandbytes/cextension.py:34: UserWarning: The installed version of bitsandbytes was compiled without GPU support. 8-bit optimizers, 8-bit multiplication, and GPU quantization are unavailable.
+  warn("The installed version of bitsandbytes was compiled without GPU support. "
+================================================================================
+DSEG660 LLM Fine-Tuning with LoRA
+================================================================================
+
+✓ Model: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+✓ Using LoRA for parameter-efficient fine-tuning
+
+Step 1: Loading tokenizer...
+✓ Tokenizer loaded
+
+Step 2: Loading base model...
+✓ Model loaded
+
+Step 3: Applying LoRA...
+'NoneType' object has no attribute 'cadam32bit_grad_fp32'
+✓ LoRA applied
+trainable params: 1,126,400 || all params: 1,101,174,784 || trainable%: 0.1023
+
+Step 4: Preparing training data...
+Map:   0%|          | 0/20 [00:00<?, ? examples/s]Map: 100%|██████████| 20/20 [00:00<00:00, 727.54 examples/s]
+The model is already on multiple devices. Skipping the move to device specified in `args`.
+✓ Prepared 20 examples
+
+Step 5: Configuring training...
+✓ Trainer configured
+
+================================================================================
+Step 6: Training (this will take a few minutes)...
+================================================================================
+
+  0%|          | 0/50 [00:00<?, ?it/s]/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py:684: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+  2%|▏         | 1/50 [00:06<05:31,  6.76s/it]                                                2%|▏         | 1/50 [00:06<05:31,  6.76s/it]  4%|▍         | 2/50 [00:10<03:46,  4.71s/it]  6%|▌         | 3/50 [00:13<03:08,  4.01s/it]  8%|▊         | 4/50 [00:16<02:49,  3.69s/it] 10%|█         | 5/50 [00:19<02:37,  3.51s/it]                                               10%|█         | 5/50 [00:19<02:37,  3.51s/it]/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py:684: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+ 12%|█▏        | 6/50 [00:23<02:39,  3.62s/it] 14%|█▍        | 7/50 [00:26<02:29,  3.47s/it] 16%|█▌        | 8/50 [00:29<02:21,  3.36s/it] 18%|█▊        | 9/50 [00:32<02:15,  3.31s/it] 20%|██        | 10/50 [00:36<02:10,  3.26s/it]                                                20%|██        | 10/50 [00:36<02:10,  3.26s/it]/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py:684: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+ 22%|██▏       | 11/50 [00:41<02:37,  4.03s/it] 24%|██▍       | 12/50 [00:45<02:23,  3.77s/it] 26%|██▌       | 13/50 [00:48<02:12,  3.58s/it] 28%|██▊       | 14/50 [00:51<02:04,  3.46s/it] 30%|███       | 15/50 [00:54<01:59,  3.41s/it]                                                30%|███       | 15/50 [00:54<01:59,  3.41s/it]/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py:684: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+ 32%|███▏      | 16/50 [00:58<01:59,  3.53s/it] 34%|███▍      | 17/50 [01:01<01:52,  3.42s/it] 36%|███▌      | 18/50 [01:04<01:47,  3.35s/it] 38%|███▊      | 19/50 [01:07<01:42,  3.29s/it] 40%|████      | 20/50 [01:11<01:37,  3.26s/it]                                                40%|████      | 20/50 [01:11<01:37,  3.26s/it]/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py:684: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+ 42%|████▏     | 21/50 [01:15<01:41,  3.51s/it] 44%|████▍     | 22/50 [01:18<01:35,  3.40s/it] 46%|████▌     | 23/50 [01:21<01:32,  3.44s/it] 48%|████▊     | 24/50 [01:25<01:28,  3.41s/it] 50%|█████     | 25/50 [01:55<04:45, 11.43s/it]                                                50%|█████     | 25/50 [01:55<04:45, 11.43s/it]/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py:684: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+ 52%|█████▏    | 26/50 [02:00<03:45,  9.41s/it] 54%|█████▍    | 27/50 [02:03<02:53,  7.56s/it] 56%|█████▌    | 28/50 [02:06<02:17,  6.26s/it] 58%|█████▊    | 29/50 [02:09<01:53,  5.40s/it] 60%|██████    | 30/50 [02:13<01:35,  4.79s/it]                                                60%|██████    | 30/50 [02:13<01:35,  4.79s/it]/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py:684: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+ 62%|██████▏   | 31/50 [02:17<01:29,  4.70s/it] 64%|██████▍   | 32/50 [02:21<01:17,  4.31s/it] 66%|██████▌   | 33/50 [02:24<01:07,  3.99s/it] 68%|██████▊   | 34/50 [02:27<00:59,  3.75s/it] 70%|███████   | 35/50 [02:30<00:53,  3.58s/it]                                                70%|███████   | 35/50 [02:30<00:53,  3.58s/it]/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py:684: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+ 72%|███████▏  | 36/50 [02:35<00:53,  3.81s/it] 74%|███████▍  | 37/50 [02:38<00:48,  3.70s/it] 76%|███████▌  | 38/50 [02:41<00:42,  3.56s/it] 78%|███████▊  | 39/50 [02:45<00:38,  3.49s/it] 80%|████████  | 40/50 [02:49<00:36,  3.64s/it]                                                80%|████████  | 40/50 [02:49<00:36,  3.64s/it]/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py:684: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+ 82%|████████▏ | 41/50 [02:53<00:33,  3.71s/it] 84%|████████▍ | 42/50 [02:56<00:28,  3.55s/it] 86%|████████▌ | 43/50 [02:59<00:24,  3.44s/it] 88%|████████▊ | 44/50 [03:02<00:20,  3.36s/it] 90%|█████████ | 45/50 [03:05<00:16,  3.31s/it]                                                90%|█████████ | 45/50 [03:05<00:16,  3.31s/it]/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py:684: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+ 92%|█████████▏| 46/50 [03:09<00:14,  3.57s/it] 94%|█████████▍| 47/50 [03:13<00:10,  3.46s/it] 96%|█████████▌| 48/50 [03:16<00:06,  3.38s/it] 98%|█████████▊| 49/50 [03:19<00:03,  3.31s/it]100%|██████████| 50/50 [03:22<00:00,  3.27s/it]                                               100%|██████████| 50/50 [03:22<00:00,  3.27s/it]                                               100%|██████████| 50/50 [03:24<00:00,  3.27s/it]100%|██████████| 50/50 [03:24<00:00,  4.08s/it]
+/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/transformers/generation/utils.py:2532: UserWarning: You are calling .generate() with the `input_ids` being on a device type different than your model's device. `input_ids` is on cpu, whereas the model is on mps. You may experience unexpected behaviors or slower generation. Please make sure that you have put `input_ids` to the correct device by calling for example input_ids = input_ids.to('mps') before running `.generate()`.
+  warnings.warn(
+{'loss': 2.0303, 'grad_norm': 1.6749316453933716, 'learning_rate': 0.0003, 'epoch': 0.2}
+{'loss': 1.9265, 'grad_norm': 1.1419003009796143, 'learning_rate': 0.000276, 'epoch': 1.0}
+{'loss': 1.6863, 'grad_norm': 1.2213555574417114, 'learning_rate': 0.00024599999999999996, 'epoch': 2.0}
+{'loss': 1.4694, 'grad_norm': 1.3908108472824097, 'learning_rate': 0.00021599999999999996, 'epoch': 3.0}
+{'loss': 1.2842, 'grad_norm': 1.4626058340072632, 'learning_rate': 0.000186, 'epoch': 4.0}
+{'loss': 1.1179, 'grad_norm': 1.9849480390548706, 'learning_rate': 0.000156, 'epoch': 5.0}
+{'loss': 0.9481, 'grad_norm': 1.9168413877487183, 'learning_rate': 0.00012599999999999997, 'epoch': 6.0}
+{'loss': 0.8315, 'grad_norm': 2.5361263751983643, 'learning_rate': 9.599999999999999e-05, 'epoch': 7.0}
+{'loss': 0.7902, 'grad_norm': 1.665419101715088, 'learning_rate': 6.599999999999999e-05, 'epoch': 8.0}
+{'loss': 0.7594, 'grad_norm': 1.9859180450439453, 'learning_rate': 3.5999999999999994e-05, 'epoch': 9.0}
+{'loss': 0.7462, 'grad_norm': 1.289384365081787, 'learning_rate': 5.999999999999999e-06, 'epoch': 10.0}
+{'train_runtime': 204.1472, 'train_samples_per_second': 0.98, 'train_steps_per_second': 0.245, 'train_loss': 1.1580442810058593, 'epoch': 10.0}
+
+================================================================================
+✓ Training complete!
+================================================================================
+
+Step 7: Saving models...
+✓ Saved LoRA adapters → lora_model/
+
+Merging LoRA weights with base model...
+✓ Saved merged model → model_merged/
+
+================================================================================
+Step 8: Testing the model...
+================================================================================
+Traceback (most recent call last):
+  File "/Users/hassanalsahli/Desktop/FineTuning/finetune_final.py", line 178, in <module>
+    outputs = merged_model.generate(
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/transformers/generation/utils.py", line 2564, in generate
+    result = decoding_method(
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/transformers/generation/utils.py", line 2784, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/transformers/models/llama/modeling_llama.py", line 459, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/transformers/utils/generic.py", line 1064, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/transformers/models/llama/modeling_llama.py", line 368, in forward
+    inputs_embeds: torch.Tensor = self.embed_tokens(input_ids)
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/nn/modules/sparse.py", line 192, in forward
+    return F.embedding(
+  File "/Users/hassanalsahli/Desktop/FineTuning/venv/lib/python3.9/site-packages/torch/nn/functional.py", line 2546, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+RuntimeError: Placeholder storage has not been allocated on MPS device!
